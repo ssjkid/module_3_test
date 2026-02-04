@@ -9,7 +9,8 @@
       "Bash(pip install:*)",
       "Bash(python -m pip:*)",
       "Bash(where python python3 py)",
-      "Bash(dir /s /b backend*.py frontendsrc*.js frontend*.json)"
+      "Bash(dir /s /b backend*.py frontendsrc*.js frontend*.json)",
+      "Bash(git push)"
     ]
   }
 }
